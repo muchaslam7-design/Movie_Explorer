@@ -10,11 +10,13 @@ A modern, high-performance movie discovery application that allows users to expl
 ---
 
 ## App Preview
-![Home Screen](<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/95a8612a-851b-481a-83ea-2680465da3f2" />
+![Home Screen](<img width="1600" height="900" alt="Screenshot (787)" src="https://github.com/user-attachments/assets/dc52f64b-0105-414c-ab64-90a6c031ea29" />
+
 )
 *Modern Dark UI with Dynamic Movie Cards*
 
-![Search Functionality](<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/b435b180-0e86-48f9-8043-2c2cb509555b" />
+![Search Functionality](<img width="1600" height="900" alt="Screenshot (788)" src="https://github.com/user-attachments/assets/6aa4a524-4a8e-47d1-94d6-6c5e228d4bea" />
+
 )
 *Real-time Movie Filtering and Search*
 
