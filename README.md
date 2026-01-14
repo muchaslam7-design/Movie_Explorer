@@ -47,3 +47,4 @@ A modern, high-performance movie discovery application that allows users to expl
 
 ---
 Developed by **Muneeba**
+
